@@ -76,15 +76,15 @@ premier-league-analytics/
 
 ### ✔️ Completed
 - [x] Project initialization and Git setup
+- [x] Web scraping infrastructure (Python/Selenium/Requests)
+- [x] Team IDs extraction
+- [x] Squad data collection
+- [x] Player profiles scraping
+- [x] CSV data export functionality
+- [x] Docker containerization of scraping API
+- [x] DigitalOcean VM deployment
 
 ### 🚧 In Progress
-- [ ] Web scraping infrastructure (Python/Selenium/Requests)
-- [ ] Team IDs extraction
-- [ ] Squad data collection
-- [ ] Player profiles scraping
-- [ ] CSV data export functionality
-- [ ] Docker containerization of scraping API
-- [ ] DigitalOcean VM deployment
 - [ ] Databricks workspace setup
 - [ ] Bronze layer implementation
 - [ ] Silver layer transformations (cleaning, deduplication)
