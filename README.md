@@ -112,29 +112,7 @@ premier-league-analytics/
 - Optimized for reporting queries
 - Daily automated refreshes
 
-## 🚀 Getting Started
-
-### Prerequisites
-```bash
-Python 3.8+
-Docker
-Git
-Databricks Account
-Power BI Desktop
-```
-
-### Installation
-
-```bash
-# Clone the repository
-git clone <repository-url>
-cd premier-league-analytics
-
-# Install Python dependencies (once available)
-pip install -r requirements.txt
-```
-
-## 📈 Roadmap
+##  Roadmap
 
 ### Phase 1: Data Collection 📅
 - [ ] Build web scrapers
@@ -165,20 +143,6 @@ pip install -r requirements.txt
 - **Dimensional Modeling**: Star schema implementation for efficient analytics
 - **Daily Automation**: Databricks Jobs ensuring daily data refresh and pipeline reliability
 - **Dual Visualization**: Power BI dashboards and custom web interface for data consumption
-
-## 🤝 Contributing
-
-This is a personal project currently under development. Feel free to open issues or suggest improvements!
-
-## 📝 Notes
-
-- Data will be sourced from publicly available Premier League information
-- The pipeline is designed to handle both batch (historical) and streaming (real-time) data
-- Focus on scalability, maintainability, and best practices
-
-## 📧 Contact
-
-For questions or collaboration opportunities, please reach out via GitHub.
 
 ---
 
